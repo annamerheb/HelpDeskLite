@@ -1,0 +1,6 @@
+<resources>
+    <color name="ticket_priority_high">#FEE2E2</color>
+    <color name="ticket_priority_medium">#FEF3C7</color>
+    <color name="ticket_priority_low">#E5E7EB</color>
+    <color name="ticket_priority_text">#1F2937</color>
+</resources>
